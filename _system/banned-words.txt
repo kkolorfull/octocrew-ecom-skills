@@ -1,0 +1,18 @@
+# One phrase per line, case-insensitive. Checked in every SKILL.md, README.md and TOOLS.md.
+# Anchor and "words to avoid" reference files are exempt because they quote these on purpose.
+game-changer
+game changer
+revolutionize
+revolutionary
+supercharge
+elevate your
+seamless
+seamlessly
+cutting-edge
+best-in-class
+next-level
+delve
+unleash
+in today's fast-paced
+look no further
+skyrocket

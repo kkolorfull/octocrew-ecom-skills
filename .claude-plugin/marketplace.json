@@ -1,0 +1,26 @@
+{
+  "name": "octocrew-ecom-skills",
+  "owner": {
+    "name": "Alina Uvarova (@uvallie), Octocrew",
+    "url": "https://github.com/uvallie"
+  },
+  "plugins": [
+    {
+      "name": "octocrew-ecom",
+      "source": "./",
+      "description": "Basic marketing skills for online stores. Free path first. MIT licensed.",
+      "version": "0.1.0",
+      "keywords": [
+        "ecommerce",
+        "shopify",
+        "marketing",
+        "seo",
+        "ai-search",
+        "meta-ads",
+        "email",
+        "klaviyo"
+      ]
+    }
+  ],
+  "description": "Octocrew e-commerce skills: twelve basic marketing skills for online stores."
+}

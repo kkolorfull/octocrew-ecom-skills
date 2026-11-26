@@ -1,0 +1,22 @@
+{
+  "name": "octocrew-ecom",
+  "version": "0.1.0",
+  "description": "Basic marketing skills for online stores: store read, brand voice, customer voice, competitors, product pages, store audit, SEO content, AI shopping visibility, Meta ad creative, email flows, social posts and a weekly report. Free path first. MIT licensed.",
+  "author": {
+    "name": "Alina Uvarova (@uvallie), Octocrew",
+    "url": "https://github.com/uvallie"
+  },
+  "homepage": "https://octocrew.ai",
+  "keywords": [
+    "ecommerce",
+    "shopify",
+    "marketing",
+    "seo",
+    "ai-search",
+    "meta-ads",
+    "email",
+    "klaviyo",
+    "product-pages",
+    "social"
+  ]
+}
