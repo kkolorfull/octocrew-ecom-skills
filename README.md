@@ -1,32 +1,14 @@
 # Octocrew e-commerce skills
 
-Twelve marketing skills for online stores, for Claude Code, Codex, Cursor and other AI
-agents.
+Twelve free ecommerce marketing skills for Claude Code, Codex, Cursor and other AI agents:
+product pages, store audit, SEO, AI shopping visibility, Meta ads, email flows, social
+posts and a weekly store report. For Shopify, WooCommerce and other online stores.
 
-They cover the basics every store should have automated by now:
-
-- reading the store;
-- knowing what customers and competitors say;
-- product pages that answer the buying questions;
-- a store audit;
-- search and AI shopping visibility;
-- Meta ads;
-- email flows;
-- social posts;
-- a weekly report that says what to do next.
-
-No edge cases and no secret sauce, just the basics done properly.
-
-Every skill works with your agent's own web access and the exports you already have. MIT
-licensed.
+The basics every store should have automated by now, done properly. Every skill works with
+your agent's own web access and the exports you already have. MIT licensed.
 
 Made by Alina Uvarova ([@uvallie](https://github.com/uvallie)) from
-[Octocrew](https://octocrew.ai). More from the team on
-[LinkedIn](https://www.linkedin.com/company/octocrew). Want this work running every week inside
-your team's tools? [Add an Octocrew agent to your team](https://octocrew.ai).
-
-Want the bigger picture? The [Octocrew blog](https://octocrew.ai/blog) covers how
-marketing agents work inside a real team, with these skills as the basic layer.
+[Octocrew](https://octocrew.ai).
 
 ## Install
 
@@ -99,6 +81,32 @@ own folder.
 
 The skills name the tools we use at the step where they help, after the free way. The
 full list, with costs and the keys each one needs, is in [TOOLS.md](TOOLS.md).
+
+## FAQ
+
+**What is an agent skill?**
+A folder with instructions, reference files and small scripts that an AI agent loads when
+the task matches. You ask "write the welcome flow for my store" and the agent follows the
+`email-flows` skill instead of improvising.
+
+**Which agents does this work with?**
+Claude Code (as skills or as a plugin), Codex, Cursor and any agent that reads the
+`SKILL.md` format. Install with `npx skills add` or the Claude Code plugin commands above.
+
+**Does it work with Shopify?**
+Yes. The skills read any public store page, Shopify and WooCommerce included. The weekly
+report reads Shopify, GA4, Meta Ads, Klaviyo and Search Console exports. No store app or
+API key is needed to start.
+
+**Do I need paid tools?**
+No. Every skill finishes its job with free data first. [TOOLS.md](TOOLS.md) lists the
+paid tools that help at specific steps, with costs.
+
+**Will it publish anything or spend money?**
+No. The skills read and draft. You review and ship.
+
+**How do I start?**
+Install, then run `/start-here` with your store's URL.
 
 ## Work with us
 
